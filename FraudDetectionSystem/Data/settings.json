@@ -1,0 +1,14 @@
+{
+  "ModelAWeight": 0.7,
+  "ModelBWeight": 0.3,
+  "LowThreshold": 0.3,
+  "HighThreshold": 0.7,
+  "HighAmountThreshold": 5000,
+  "VeryHighAmountThreshold": 15000,
+  "MicroTransactionThreshold": 2,
+  "RepeatedTransactionWindowMinutes": 15,
+  "BurstWindowMinutes": 10,
+  "BurstCountThreshold": 4,
+  "TrainedModelPath": "TrainedModels\\fraud_model.zip",
+  "AutoSaveAnalyzedTransactions": true
+}

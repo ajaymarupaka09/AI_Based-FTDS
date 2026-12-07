@@ -1,0 +1,17 @@
+# Build outputs
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Large Kaggle dataset & trained model artifacts
+FraudDetectionSystem/Dataset/*.csv
+FraudDetectionSystem/TrainedModels/*.zip
+FraudDetectionSystem/TrainedModels/*.meta.json
+
+# Backup / OS files
+*.corrupt_*.bak
+Thumbs.db
+.DS_Store
